@@ -24,7 +24,7 @@
 # Tentative CS Offerings Spring 2018
 | Course ID | Name | Req? | Instructor | Load | Cap | Demand | Timeslot |
 |-----------|------|------|------------|------|-----|--------|----------|
-|CSC 151.01| Functional	Problem	Solving| Y| |Rebelsky| 1 |32 |60+ 8	-	MWF	8:30-9:50|
+|CSC 151.01| Functional	Problem	Solving| Y|Rebelsky| 1 |32 |60+| 8	-	MWF	8:30-9:50|
 |CSC 151.02| Functional	Problem	Solving |Y |Klinge| 1 |32| |9	-	MWF	10:00-11:20|
 |CSC 161.01| Imperative	Problem	Solving	& … |Y |Walker |1 |30 |50+| 1	-	MTWF	8:00-8:50|
 |CSC 161.02| Imperative	Problem	Solving	& … |Y |Weinman| 1| 30 ||3	-	MTWF	10:00-10:50|
